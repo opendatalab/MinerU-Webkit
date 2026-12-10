@@ -1,7 +1,7 @@
 import inspect
 from pathlib import Path
 
-import commentjson as json
+import json5 as json
 
 
 class ErrorMsg:

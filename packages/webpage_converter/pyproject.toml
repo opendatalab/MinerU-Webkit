@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
     "cairosvg>=2.8.2",
-    "commentjson>=0.9.0",
+    "json5>=0.12.1",
     "loguru>=0.7.3",
     "lxml>=6.0.2",
     "lxml-html-clean>=0.4.3",
