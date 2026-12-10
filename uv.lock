@@ -142,15 +142,6 @@ wheels = [
 ]
 
 [[package]]
-name = "commentjson"
-version = "0.9.0"
-source = { registry = "https://pypi.tuna.tsinghua.edu.cn/simple/" }
-dependencies = [
-    { name = "lark-parser" },
-]
-sdist = { url = "https://pypi.tuna.tsinghua.edu.cn/packages/c0/76/c4aa9e408dbacee3f4de8e6c5417e5f55de7e62fb5a50300e1233a2c9cb5/commentjson-0.9.0.tar.gz", hash = "sha256:42f9f231d97d93aff3286a4dc0de39bfd91ae823d1d9eba9fa901fe0c7113dd4", size = 8653, upload-time = "2020-10-05T18:49:06.524Z" }
-
-[[package]]
 name = "cssselect2"
 version = "0.9.0"
 source = { registry = "https://pypi.tuna.tsinghua.edu.cn/simple/" }
@@ -233,6 +224,15 @@ source = { registry = "https://pypi.tuna.tsinghua.edu.cn/simple/" }
 sdist = { url = "https://pypi.tuna.tsinghua.edu.cn/packages/41/f2/d34e8b3a08a9cc79a50b2208a93dce981fe615b64d5a4d4abee421d898df/joblib-1.5.3.tar.gz", hash = "sha256:8561a3269e6801106863fd0d6d84bb737be9e7631e33aaed3fb9ce5953688da3", size = 331603, upload-time = "2025-12-15T08:41:46.427Z" }
 wheels = [
     { url = "https://pypi.tuna.tsinghua.edu.cn/packages/7b/91/984aca2ec129e2757d1e4e3c81c3fcda9d0f85b74670a094cc443d9ee949/joblib-1.5.3-py3-none-any.whl", hash = "sha256:5fc3c5039fc5ca8c0276333a188bbd59d6b7ab37fe6632daa76bc7f9ec18e713", size = 309071, upload-time = "2025-12-15T08:41:44.973Z" },
+]
+
+[[package]]
+name = "json5"
+version = "0.17.3"
+source = { registry = "https://pypi.tuna.tsinghua.edu.cn/simple/" }
+sdist = { url = "https://pypi.tuna.tsinghua.edu.cn/packages/16/1f/58a4d7ee466f81bc3c7337036380fc6d49de3afb7855d74f8121b1e89b32/json5-0.17.3.tar.gz", hash = "sha256:8d0278ad34ebaa9c3af76d9519274811830224a2d1cd5af156dbd067f461b8a4", size = 54234, upload-time = "2026-10-09T21:19:28.335Z" }
+wheels = [
+    { url = "https://pypi.tuna.tsinghua.edu.cn/packages/ae/39/e689b616c4279a821d5842a8a85c1874540f8d58e35028df93f2182120c2/json5-0.17.3-py3-none-any.whl", hash = "sha256:2c8b22a893c35cd6a3c5ccbf1dd1c7d02c25dc1b5897fea658f9bf08c2e05f9a", size = 34809, upload-time = "2026-10-09T21:19:27.357Z" },
 ]
 
 [[package]]
@@ -401,11 +401,11 @@ wheels = [
 
 [[package]]
 name = "mineru-webkit"
-version = "0.1.5"
+version = "0.1.6"
 source = { editable = "." }
 dependencies = [
     { name = "cairosvg" },
-    { name = "commentjson" },
+    { name = "json5" },
     { name = "lark" },
     { name = "lark-parser" },
     { name = "loguru" },
@@ -442,7 +442,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "cairosvg", specifier = ">=2.8.2" },
-    { name = "commentjson", specifier = ">=0.9.0" },
+    { name = "json5", specifier = ">=0.12.1" },
     { name = "lark", specifier = ">=1.2.2" },
     { name = "lark-parser", specifier = ">=0.7.8" },
     { name = "loguru", specifier = ">=0.7.3" },
@@ -1433,7 +1433,7 @@ version = "0.1.0"
 source = { editable = "packages/webpage_converter" }
 dependencies = [
     { name = "cairosvg" },
-    { name = "commentjson" },
+    { name = "json5" },
     { name = "lark" },
     { name = "lark-parser" },
     { name = "loguru" },
@@ -1456,7 +1456,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "cairosvg", specifier = ">=2.8.2" },
-    { name = "commentjson", specifier = ">=0.9.0" },
+    { name = "json5", specifier = ">=0.12.1" },
     { name = "lark", specifier = ">=1.2.2" },
     { name = "lark-parser", specifier = ">=0.7.8" },
     { name = "loguru", specifier = ">=0.7.3" },
@@ -1481,6 +1481,7 @@ name = "webpage-extractor"
 version = "0.1.0"
 source = { editable = "packages/webpage_extractor" }
 dependencies = [
+    { name = "json5" },
     { name = "loguru" },
     { name = "lxml" },
     { name = "numpy", version = "2.2.6", source = { registry = "https://pypi.tuna.tsinghua.edu.cn/simple/" }, marker = "python_full_version < '3.11'" },
@@ -1492,6 +1493,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
+    { name = "json5", specifier = ">=0.12.1" },
     { name = "loguru", specifier = ">=0.7.3" },
     { name = "lxml", specifier = ">=6.0.2" },
     { name = "numpy", specifier = ">=2.2.6" },

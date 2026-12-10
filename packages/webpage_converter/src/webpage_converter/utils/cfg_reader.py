@@ -1,6 +1,6 @@
 import os
 
-import commentjson as json
+import json5 as json
 from loguru import logger
 
 from ..exception.exception import ModelResourceException

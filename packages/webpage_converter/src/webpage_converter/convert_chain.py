@@ -1,6 +1,6 @@
 import traceback
 
-import commentjson as json
+import json5 as json
 
 from .abstracts.converter_abstract import AbstractConverter
 from .abstracts.post_abstract import AbstractPostConverter
